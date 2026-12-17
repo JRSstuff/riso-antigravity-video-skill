@@ -1,0 +1,17 @@
+# Rendered outputs & QA frames (generated locally, never commit large binaries)
+renders/
+review/
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+*.m4a
+*.flac
+
+# Python & OS clutter
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+Thumbs.db
